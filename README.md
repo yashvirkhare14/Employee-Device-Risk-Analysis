@@ -32,19 +32,22 @@ A simple SQL case study using MySQL
   - Data Analysis: Used filters, joins, grouping and a subquery to study the data.
 
 ## 🖼️ Output
-  - Employees with Expired Antivirus
-<img width="994" height="352" alt="image" src="https://github.com/user-attachments/assets/eec276f5-758b-4d2a-9191-894cd2ffe6a1" />
 
-  - Devices by Operating System
-<img width="484" height="422" alt="image" src="https://github.com/user-attachments/assets/a9cb7741-8ddd-4d9d-9b63-597c6890c154" />
+1. Employees with Expired Antivirus
+<img width="449" height="146" alt="image" src="https://github.com/user-attachments/assets/c35b910e-786b-43b3-957e-df7d95d822a3" />
 
 
-  - Expired Antivirus by Department
-<img width="574" height="282" alt="image" src="https://github.com/user-attachments/assets/f9c9566b-3e96-4a46-bf5d-ed88d8969bba" />
+2. Devices by Operating System
+<img width="218" height="175" alt="image" src="https://github.com/user-attachments/assets/f165398c-6dfb-4922-b402-03acc36359e3" />
 
 
-  - Devices Without Any Incident
-<img width="684" height="352" alt="image" src="https://github.com/user-attachments/assets/d1f70e28-753d-4bda-a31d-75ad910c0e49" />
+ 3. Expired Antivirus by Department
+<img width="263" height="117" alt="image" src="https://github.com/user-attachments/assets/0b4cd27c-c570-4065-b8dc-221f3272c4a6" />
+
+
+4. Devices Without Any Incident
+<img width="306" height="146" alt="image" src="https://github.com/user-attachments/assets/f6005df5-2a37-4562-a5ab-244cb0b96efd" />
+
 
 
 ## 📊 Key Insights
