@@ -25,11 +25,25 @@ A simple SQL case study using MySQL
   - Records: 12 employees, 13 devices, 14 incidents
   - Relationship: One employee can own many devices, and one device can have many incidents.
   - Note: The incident records are illustrative sample data.
-
+ 
 ## 🔍 Project Workflow
-  - Database Creation: Created the database and three tables with primary and foreign keys.
-  - Data Insertion: Added the records and practised INSERT, UPDATE and DELETE.
-  - Data Analysis: Used filters, joins, grouping and a subquery to study the data.
+### 1️⃣ Database Design
+   - Planned three tables: employees, devices and incidents.
+   - Connected the tables using primary keys and foreign keys.
+### 2️⃣ Database and Table Creation
+   - Created the cyber_db database and its tables using CREATE.
+   - Used ALTER to change a column and DROP to remove a temporary table.
+### 3️⃣ Data Insertion and Manipulation
+   - Added employee, device and incident records using INSERT.
+   - Practised UPDATE and DELETE on a sample employee record.
+### 4️⃣ Data Analysis
+   - Filtered devices with expired antivirus using WHERE.
+   - Combined tables using INNER JOIN and LEFT JOIN.
+   - Counted records using GROUP BY and HAVING.
+   - Used a subquery to find employees with newer devices.
+### 5️⃣ Results and Insights
+   - Reviewed the query outputs.
+   - Summarised the main security risks.
 
 ## 🖼️ Output
 
