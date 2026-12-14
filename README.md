@@ -6,7 +6,7 @@ A simple SQL case study using MySQL
   - This project studies employee, device and incident data to find security risks in a company.
   - It uses three related tables to see who holds which device, whether its antivirus is current and which devices have had incidents.
     
-🎯 Project Objectives
+## 🎯 Project Objectives
   - Create a database with three related tables.
   - Insert, update and delete records.
   - Find devices with expired antivirus.
@@ -25,6 +25,8 @@ A simple SQL case study using MySQL
   - Records: 12 employees, 13 devices, 14 incidents
   - Relationship: One employee can own many devices, and one device can have many incidents.
   - Note: The incident records are illustrative sample data.
+<img width="700" height="232" alt="image" src="https://github.com/user-attachments/assets/ce4ba8f6-3a29-4d80-b3f1-13842be2a800" />
+
  
 ## 🔍 Project Workflow
 ### 1️⃣ Database Design
@@ -46,6 +48,7 @@ A simple SQL case study using MySQL
    - Summarised the main security risks.
 
 ## 🖼️ Output
+The full SQL code is in case_study_1.sql.
 
 1. Employees with Expired Antivirus
 <img width="449" height="146" alt="image" src="https://github.com/user-attachments/assets/c35b910e-786b-43b3-957e-df7d95d822a3" />
@@ -61,6 +64,17 @@ A simple SQL case study using MySQL
 
 4. Devices Without Any Incident
 <img width="306" height="146" alt="image" src="https://github.com/user-attachments/assets/f6005df5-2a37-4562-a5ab-244cb0b96efd" />
+
+
+
+## 📂 Project Structure
+
+``` text
+Employee-Device-Risk-Analysis/
+├── Case_Study_1.sql
+├── Case_Study_1_Documentation.pdf
+└── README.md
+```
 
 
 
