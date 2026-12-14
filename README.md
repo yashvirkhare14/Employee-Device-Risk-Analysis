@@ -107,7 +107,7 @@ The case study can be extended with additional functionality, such as:
 
 This project used SQL to study employee, device and incident data. The results show that expired antivirus is a clear risk, so the team should renew it, starting with Sales.
 
-## 👤 Author
+## 👨‍💻 Author
 
 **Yash Virkhare**
 
